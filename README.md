@@ -38,6 +38,23 @@ Outside code I shoot travel photos and short films.
 
 <br>
 
+### What I work on
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/nn-dark.gif">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/nn-light.gif">
+    <img alt="Animated neural network passing a signal from input to output" src="./assets/nn-dark.gif" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sql-dark.gif">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sql-light.gif">
+    <img alt="psql query listing projects and their status" src="./assets/sql-dark.gif" width="49%">
+  </picture>
+</p>
+
+<br>
+
 ### Selected work
 
 | Project | What it is | Built with |
@@ -75,6 +92,17 @@ Outside code I shoot travel photos and short films.
 </p>
 
 Also Oracle, SQL Server, pandas, Keras, LaTeX, Premiere Pro and Photoshop.
+
+<br>
+
+### Trophies
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=ahsam991&theme=flat&no-frame=true&no-bg=true&row=1&column=7&margin-w=12">
+    <img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=ahsam991&theme=dracula&no-frame=true&no-bg=true&row=1&column=7&margin-w=12">
+  </picture>
+</p>
 
 <br>
 
