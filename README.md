@@ -111,8 +111,9 @@ Also Oracle, SQL Server, pandas, Keras, LaTeX, Premiere Pro and Photoshop.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=ahsam991&theme=flat&no-frame=true&no-bg=true&row=1&column=7&margin-w=12">
-    <img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=ahsam991&theme=dracula&no-frame=true&no-bg=true&row=1&column=7&margin-w=12">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahsam991/ahsam991/output/trophies-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahsam991/ahsam991/output/trophies-light.svg">
+    <img alt="GitHub trophies for commits, pull requests, repositories, stars, followers and years on GitHub" src="https://raw.githubusercontent.com/ahsam991/ahsam991/output/trophies-dark.svg" width="100%">
   </picture>
 </p>
 
