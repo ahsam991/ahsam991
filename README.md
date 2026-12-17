@@ -13,9 +13,17 @@
 
 <br>
 
-I work with data at every layer: training detection models, writing the SQL that reporting runs on, and running a small online shop where both of those things meet real customers. I moved to London in 2026 for an MSc in Data Science at Kingston University.
+<h3><img src="https://user-images.githubusercontent.com/74038190/214644152-52f47eb3-5e31-4f47-8758-05c9468d5596.gif" width="28" alt=""> Hi, I'm Ahsam</h3>
+
+<img align="right" src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif" width="340" alt="Illustration of someone working at a desk">
+
+I work with data at every layer: training detection models, writing the SQL that reporting runs on, and running a small online shop where both of those things meet real customers.
+
+I moved to London in 2026 for an MSc in Data Science at Kingston University.
 
 Outside code I shoot travel photos and short films.
+
+<br clear="right">
 
 <p align="center">
   <picture>
@@ -25,7 +33,7 @@ Outside code I shoot travel photos and short films.
   </picture>
 </p>
 
-<br>
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="">
 
 ### Now
 
@@ -36,7 +44,7 @@ Outside code I shoot travel photos and short films.
 | Founder | [Adiari](https://adiari.shop) | Since 2024 |
 | MSc Data Science (Professional Placement) | Kingston University London | Since 2026 |
 
-<br>
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="">
 
 ### What I work on
 
@@ -80,20 +88,24 @@ Outside code I shoot travel photos and short films.
 
 </details>
 
-<br>
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="">
 
 ### Stack
 
+<img align="right" src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif" width="230" alt="">
+
 <p>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,pytorch,sklearn,postgres,mysql,nextjs,nestjs,react,ts,php,flutter,dotnet,git,aws,vercel,figma&theme=light&perline=16">
-    <img alt="Python, PyTorch, scikit-learn, PostgreSQL, MySQL, Next.js, NestJS, React, TypeScript, PHP, Flutter, .NET, Git, AWS, Vercel, Figma" src="https://skillicons.dev/icons?i=python,pytorch,sklearn,postgres,mysql,nextjs,nestjs,react,ts,php,flutter,dotnet,git,aws,vercel,figma&theme=dark&perline=16">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,pytorch,sklearn,postgres,mysql,nextjs,nestjs,react,ts,php,flutter,dotnet,git,aws,vercel,figma&theme=light&perline=8">
+    <img alt="Python, PyTorch, scikit-learn, PostgreSQL, MySQL, Next.js, NestJS, React, TypeScript, PHP, Flutter, .NET, Git, AWS, Vercel, Figma" src="https://skillicons.dev/icons?i=python,pytorch,sklearn,postgres,mysql,nextjs,nestjs,react,ts,php,flutter,dotnet,git,aws,vercel,figma&theme=dark&perline=8">
   </picture>
 </p>
 
 Also Oracle, SQL Server, pandas, Keras, LaTeX, Premiere Pro and Photoshop.
 
-<br>
+<br clear="right">
+
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="">
 
 ### Trophies
 
@@ -126,4 +138,9 @@ Also Oracle, SQL Server, pandas, Keras, LaTeX, Premiere Pro and Photoshop.
 
 <br>
 
-<p align="center"><sub>Thanks for reading. <a href="mailto:ahsamulhaque.aiub@gmail.com">Email</a> is the quickest way to reach me.</sub></p>
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="">
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/214644145-264f4759-7633-441e-9d67-d8dda9d50d26.gif" width="64" alt=""><br>
+  <sub>Thanks for reading. <a href="mailto:ahsamulhaque.aiub@gmail.com">Email</a> is the quickest way to reach me.</sub>
+</p>
