@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="256" viewBox="0 0 1200 256" role="img" aria-label="MD Ahsamul Haque. ML researcher, database engineer, founder.">
+<style>
+  .sans{font-family:ui-sans-serif,-apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  .name{font-size:56px;font-weight:600;letter-spacing:-1.5px;fill:#ede9fe;opacity:0;animation:rise .9s .2s cubic-bezier(.2,.7,.2,1) forwards}
+  .tag{font-size:14px;letter-spacing:3px;fill:#a78bfa;opacity:0;animation:fade .8s forwards}
+  .role{font-size:20px;fill:#a1a1aa;opacity:0;animation:cycle 12s infinite}
+  .prompt{font-size:20px;fill:#a78bfa;opacity:0;animation:fade .6s .9s forwards}
+  .loc{font-size:13px;fill:#a1a1aa;opacity:0;animation:fade .8s 1.2s forwards}
+  .rule{stroke:#3b2f63;stroke-width:1;stroke-dasharray:1072;stroke-dashoffset:1072;animation:draw 1.6s .4s ease-out forwards}
+  .dots{animation:drift 6s linear infinite}
+  .pulse{fill:#a78bfa;transform-origin:1112px 64px;animation:pulse 2.4s ease-out infinite}
+  .caret{fill:#a78bfa;animation:blink 1s steps(1) infinite}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @keyframes fade{to{opacity:1}}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @keyframes drift{to{transform:translateX(-24px)}}
+  @keyframes blink{50%{opacity:0}}
+  @keyframes pulse{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(3.2)}}
+  @keyframes cycle{0%{opacity:0;transform:translateY(8px)}3%,22%{opacity:1;transform:none}25%,100%{opacity:0;transform:translateY(-8px)}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.name,.tag,.prompt,.loc{opacity:1}.rule{stroke-dashoffset:0}.role:first-of-type{opacity:1}}
+</style>
+<defs>
+  <pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#3d3360"/></pattern>
+  <linearGradient id="g" x1="0" x2="1"><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".9"/></linearGradient>
+  <mask id="m"><rect width="1200" height="256" fill="url(#g)"/></mask>
+</defs>
+<rect width="1200" height="256" rx="16" fill="#0b0a10"/>
+<g mask="url(#m)"><rect class="dots" x="0" y="0" width="1224" height="256" fill="url(#p)"/></g>
+<text class="tag mono" x="64" y="72">AHSAM991 / README</text>
+<circle class="pulse" cx="1112" cy="64" r="4"/><circle cx="1112" cy="64" r="4" fill="#a78bfa"/>
+<text class="loc mono" x="1096" y="69" text-anchor="end">London, UK</text>
+<text class="name sans" x="62" y="150">MD Ahsamul Haque</text>
+<line class="rule" x1="64" y1="178" x2="1136" y2="178"/>
+<text class="prompt mono" x="64" y="214">&gt;</text>
+<g class="sans"><text class="role" style="animation-delay:0s" x="86" y="214">ML researcher at Techwings Lab</text>
+<text class="role" style="animation-delay:3s" x="86" y="214">Database engineer at V2 Technologies</text>
+<text class="role" style="animation-delay:6s" x="86" y="214">Founder of adiari.shop</text>
+<text class="role" style="animation-delay:9s" x="86" y="214">MSc Data Science, Kingston University London</text></g>
+</svg>
