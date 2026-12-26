@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="852" height="168" viewBox="0 0 852 168" role="img" aria-label="GitHub trophies">
+<style>
+  text{font-family:ui-sans-serif,-apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
+  .r{font-size:15px;font-weight:800}
+  .v{font-size:22px;font-weight:600}
+  .l{font-size:12px}
+  .card{opacity:0;animation:up .7s cubic-bezier(.2,.7,.2,1) forwards}
+  .shine{animation:shine 4s 1.2s ease-in-out infinite}
+  @keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1}}
+  @keyframes shine{0%{opacity:0;transform:skewX(-20deg) translateX(0)}10%{opacity:.55}25%{opacity:0;transform:skewX(-20deg) translateX(40px)}100%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){.card,.shine{animation:none;opacity:1}.shine{opacity:0}}
+</style>
+  <g class="card" style="animation-delay:0.00s" transform="translate(0 0)">
+    <rect x="0.5" y="0.5" width="131" height="167" rx="14" fill="#14121f" stroke="#2a2440"/>
+    <g transform="translate(66.0 52)">
+      <circle r="30" fill="#4c1d95" opacity=".35"/>
+      <path d="M-14 -20h28v12a14 14 0 0 1-28 0z" fill="#a78bfa"/>
+      <path d="M-14 -16h-6a6 6 0 0 0 6 12M14 -16h6a6 6 0 0 1-6 12" fill="none" stroke="#a78bfa" stroke-width="3"/>
+      <rect x="-3" y="5" width="6" height="8" fill="#a78bfa"/>
+      <rect x="-11" y="13" width="22" height="5" rx="2" fill="#a78bfa"/>
+      <rect class="shine" x="-18" y="-22" width="6" height="42" fill="#fff" opacity="0" transform="skewX(-20)"/>
+      <text y="-4" text-anchor="middle" class="r" fill="#14121f">B</text>
+    </g>
+    <text x="66.0" y="116" text-anchor="middle" class="v" fill="#ede9fe">370</text>
+    <text x="66.0" y="140" text-anchor="middle" class="l" fill="#a1a1aa">Commits</text>
+  </g>
+  <g class="card" style="animation-delay:0.12s" transform="translate(144 0)">
+    <rect x="0.5" y="0.5" width="131" height="167" rx="14" fill="#14121f" stroke="#2a2440"/>
+    <g transform="translate(66.0 52)">
+      <circle r="30" fill="#4c1d95" opacity=".35"/>
+      <path d="M-14 -20h28v12a14 14 0 0 1-28 0z" fill="#a78bfa"/>
+      <path d="M-14 -16h-6a6 6 0 0 0 6 12M14 -16h6a6 6 0 0 1-6 12" fill="none" stroke="#a78bfa" stroke-width="3"/>
+      <rect x="-3" y="5" width="6" height="8" fill="#a78bfa"/>
+      <rect x="-11" y="13" width="22" height="5" rx="2" fill="#a78bfa"/>
+      <rect class="shine" x="-18" y="-22" width="6" height="42" fill="#fff" opacity="0" transform="skewX(-20)"/>
+      <text y="-4" text-anchor="middle" class="r" fill="#14121f">B</text>
+    </g>
+    <text x="66.0" y="116" text-anchor="middle" class="v" fill="#ede9fe">25</text>
+    <text x="66.0" y="140" text-anchor="middle" class="l" fill="#a1a1aa">Pull requests</text>
+  </g>
+  <g class="card" style="animation-delay:0.24s" transform="translate(288 0)">
+    <rect x="0.5" y="0.5" width="131" height="167" rx="14" fill="#14121f" stroke="#2a2440"/>
+    <g transform="translate(66.0 52)">
+      <circle r="30" fill="#4c1d95" opacity=".35"/>
+      <path d="M-14 -20h28v12a14 14 0 0 1-28 0z" fill="#f5d0fe"/>
+      <path d="M-14 -16h-6a6 6 0 0 0 6 12M14 -16h6a6 6 0 0 1-6 12" fill="none" stroke="#f5d0fe" stroke-width="3"/>
+      <rect x="-3" y="5" width="6" height="8" fill="#f5d0fe"/>
+      <rect x="-11" y="13" width="22" height="5" rx="2" fill="#f5d0fe"/>
+      <rect class="shine" x="-18" y="-22" width="6" height="42" fill="#fff" opacity="0" transform="skewX(-20)"/>
+      <text y="-4" text-anchor="middle" class="r" fill="#14121f">S</text>
+    </g>
+    <text x="66.0" y="116" text-anchor="middle" class="v" fill="#ede9fe">82</text>
+    <text x="66.0" y="140" text-anchor="middle" class="l" fill="#a1a1aa">Repositories</text>
+  </g>
+  <g class="card" style="animation-delay:0.36s" transform="translate(432 0)">
+    <rect x="0.5" y="0.5" width="131" height="167" rx="14" fill="#14121f" stroke="#2a2440"/>
+    <g transform="translate(66.0 52)">
+      <circle r="30" fill="#4c1d95" opacity=".35"/>
+      <path d="M-14 -20h28v12a14 14 0 0 1-28 0z" fill="#a78bfa"/>
+      <path d="M-14 -16h-6a6 6 0 0 0 6 12M14 -16h6a6 6 0 0 1-6 12" fill="none" stroke="#a78bfa" stroke-width="3"/>
+      <rect x="-3" y="5" width="6" height="8" fill="#a78bfa"/>
+      <rect x="-11" y="13" width="22" height="5" rx="2" fill="#a78bfa"/>
+      <rect class="shine" x="-18" y="-22" width="6" height="42" fill="#fff" opacity="0" transform="skewX(-20)"/>
+      <text y="-4" text-anchor="middle" class="r" fill="#14121f">C</text>
+    </g>
+    <text x="66.0" y="116" text-anchor="middle" class="v" fill="#ede9fe">4</text>
+    <text x="66.0" y="140" text-anchor="middle" class="l" fill="#a1a1aa">Stars</text>
+  </g>
+  <g class="card" style="animation-delay:0.48s" transform="translate(576 0)">
+    <rect x="0.5" y="0.5" width="131" height="167" rx="14" fill="#14121f" stroke="#2a2440"/>
+    <g transform="translate(66.0 52)">
+      <circle r="30" fill="#4c1d95" opacity=".35"/>
+      <path d="M-14 -20h28v12a14 14 0 0 1-28 0z" fill="#a78bfa"/>
+      <path d="M-14 -16h-6a6 6 0 0 0 6 12M14 -16h6a6 6 0 0 1-6 12" fill="none" stroke="#a78bfa" stroke-width="3"/>
+      <rect x="-3" y="5" width="6" height="8" fill="#a78bfa"/>
+      <rect x="-11" y="13" width="22" height="5" rx="2" fill="#a78bfa"/>
+      <rect class="shine" x="-18" y="-22" width="6" height="42" fill="#fff" opacity="0" transform="skewX(-20)"/>
+      <text y="-4" text-anchor="middle" class="r" fill="#14121f">B</text>
+    </g>
+    <text x="66.0" y="116" text-anchor="middle" class="v" fill="#ede9fe">15</text>
+    <text x="66.0" y="140" text-anchor="middle" class="l" fill="#a1a1aa">Followers</text>
+  </g>
+  <g class="card" style="animation-delay:0.60s" transform="translate(720 0)">
+    <rect x="0.5" y="0.5" width="131" height="167" rx="14" fill="#14121f" stroke="#2a2440"/>
+    <g transform="translate(66.0 52)">
+      <circle r="30" fill="#4c1d95" opacity=".35"/>
+      <path d="M-14 -20h28v12a14 14 0 0 1-28 0z" fill="#a78bfa"/>
+      <path d="M-14 -16h-6a6 6 0 0 0 6 12M14 -16h6a6 6 0 0 1-6 12" fill="none" stroke="#a78bfa" stroke-width="3"/>
+      <rect x="-3" y="5" width="6" height="8" fill="#a78bfa"/>
+      <rect x="-11" y="13" width="22" height="5" rx="2" fill="#a78bfa"/>
+      <rect class="shine" x="-18" y="-22" width="6" height="42" fill="#fff" opacity="0" transform="skewX(-20)"/>
+      <text y="-4" text-anchor="middle" class="r" fill="#14121f">B</text>
+    </g>
+    <text x="66.0" y="116" text-anchor="middle" class="v" fill="#ede9fe">3</text>
+    <text x="66.0" y="140" text-anchor="middle" class="l" fill="#a1a1aa">Years on GitHub</text>
+  </g>
+</svg>
